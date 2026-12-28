@@ -1,0 +1,18 @@
+#ROS2 第四次考核
+环境： Ubuntu24.04+ROS2 Jazzy
+
+## 编译
+cd~/ros2_ws
+colcon build
+source install/setup.bash
+
+## 任务一运行
+终端A:ros2 run foeth_stduy publisher
+终端B:ros2 run foeth_study subscriber
+
+## 任务二运行
+终端A:ros2 run forth_study count_up_server
+终端B:
+ros2 run forth_study count_up_client 5
+ros2 run forth_study count_up_client 0
+ros2 run forth_study count_up_client 8 cancel
